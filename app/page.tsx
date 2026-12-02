@@ -60,12 +60,12 @@ function Header() {
           <SearchBar />
 
           <div className="flex items-center gap-4 md:gap-7 font-semibold text-sm">
-            <Link
+            {/* <Link
               href="/wishlist"
               className="hover:text-orange-500 transition"
             >
               ❤️ Wishlist
-            </Link>
+            </Link> */}
 
             <Link
               href="/orders"
